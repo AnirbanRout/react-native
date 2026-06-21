@@ -27,9 +27,9 @@ const ToDoList = () => {
   };
 
   const filteredTaks = useMemo(() => {
-    return todoitems.filter((item) => {
-      return item.text.toLowerCase().includes(search.toLowerCase());
-    });
+    return todoitems.filter((item) =>
+      item.text.toLowerCase().includes(search.toLowerCase()),
+    );
   }, [todoitems, search]);
 
   return (

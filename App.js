@@ -1,7 +1,6 @@
 import React from "react";
 import { View, Text } from "react-native";
 import ToDoPage from "./pages/ToDoPage";
-// import ToDoPage from "./project/ToDo/pages/ToDoPage";
 
 const App = () => {
   return (
